@@ -84,7 +84,7 @@ These results indicate improved numerical similarity and structural similarity t
 └── requirements.txt
 ```
 
-See the notebook in `notebooks/` for the implementation currently tracked in this repository. Ensure that the notebook is synchronized with the final reported run before treating it as an exact reproduction of the metrics above.
+See the [final ESRGAN MRI super-resolution notebook](notebooks/Untitled18.ipynb) for the implementation and experiment. The notebook is included in this repository on the `main` branch.
 
 ## References
 
